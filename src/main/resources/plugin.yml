@@ -1,0 +1,19 @@
+name: CommandFramework
+version: 1.0.0
+main: dev.portfolio.cmd.FrameworkPlugin
+api-version: '1.21'
+author: Portfolio
+description: Annotation-driven commands with permissions, cooldowns, and tab completion.
+
+commands:
+  hello:
+    description: Sample command discovered by the annotation scanner.
+    usage: /hello [name]
+
+permissions:
+  framework.hello:
+    description: Allows using /hello.
+    default: true
+  framework.cooldown.bypass:
+    description: Bypasses per-command cooldowns.
+    default: op
